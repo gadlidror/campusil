@@ -2,6 +2,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import random
+import inspect
 
 from .utils import expect_assert
 from .func_families import Line, Square, Poli
